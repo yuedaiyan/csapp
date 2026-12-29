@@ -1,0 +1,44 @@
+# ========================================
+# VS Code single-file build outputs
+# ========================================
+
+.csapp-build/
+
+
+# ========================================
+# Toolchain practice build outputs
+# ========================================
+
+/playground/toolchain/hello
+/playground/toolchain/hello32
+/playground/toolchain/hello64
+/playground/toolchain/hello-clang
+/playground/toolchain/hello-linked
+/playground/toolchain/hello.i
+/playground/toolchain/hello.s
+/playground/toolchain/hello.o
+/playground/toolchain/demo
+
+
+# ========================================
+# macOS
+# ========================================
+
+.DS_Store
+
+
+# ========================================
+# Temporary editor files
+# ========================================
+
+*.swp
+*.swo
+*~
+
+
+# ========================================
+# Python cache
+# ========================================
+
+__pycache__/
+*.pyc

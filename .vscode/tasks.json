@@ -1,0 +1,42 @@
+{
+    "version": "2.0.0",
+    "tasks": [
+        {
+            "label": "CSAPP: Build Current C/C++ File",
+            "type": "process",
+            "command": "/bin/bash",
+            "args": [
+                "${workspaceFolder}/.vscode/build-single.sh",
+                "${file}"
+            ],
+            "options": {
+                "cwd": "${fileDirname}"
+            },
+            "problemMatcher": {
+                "base": "$gcc",
+                "fileLocation": "absolute"
+            },
+            "group": {
+                "kind": "build",
+                "isDefault": true
+            }
+        },
+        {
+            "label": "CSAPP: Build Demo",
+            "type": "process",
+            "command": "/usr/bin/make",
+            "args": ["demo"],
+            "options": {
+                "cwd": "${workspaceFolder}/playground/toolchain"
+            },
+            "problemMatcher": {
+                "base": "$gcc",
+                "fileLocation": [
+                    "relative",
+                    "${workspaceFolder}/playground/toolchain"
+                ]
+            },
+            "group": "build"
+        }
+    ]
+}

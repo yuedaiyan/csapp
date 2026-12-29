@@ -1,0 +1,33 @@
+{
+    "version": "0.2.0",
+    "configurations": [
+        {
+            "name": "CSAPP: Debug Current C/C++ File",
+            "type": "cppdbg",
+            "request": "launch",
+            "program": "${fileDirname}/.csapp-build/${fileBasename}.out",
+            "args": [],
+            "stopAtEntry": false,
+            "cwd": "${fileDirname}",
+            "environment": [],
+            "externalConsole": false,
+            "MIMode": "gdb",
+            "miDebuggerPath": "/usr/bin/gdb",
+            "preLaunchTask": "CSAPP: Build Current C/C++ File"
+        },
+        {
+            "name": "CSAPP: Debug Demo",
+            "type": "cppdbg",
+            "request": "launch",
+            "program": "${workspaceFolder}/playground/toolchain/demo",
+            "args": [],
+            "stopAtEntry": false,
+            "cwd": "${workspaceFolder}/playground/toolchain",
+            "environment": [],
+            "externalConsole": false,
+            "MIMode": "gdb",
+            "miDebuggerPath": "/usr/bin/gdb",
+            "preLaunchTask": "CSAPP: Build Demo"
+        }
+    ]
+}
