@@ -1,0 +1,11 @@
+https://raw.githubusercontent.com/fjc-hub/CS-APP/5c6ceeda5fdf394fcf6593e2daaa4e9e052a9388/Labs/Lab07-malloc/traces/amptjp-bal.rep
+https://raw.githubusercontent.com/fjc-hub/CS-APP/5c6ceeda5fdf394fcf6593e2daaa4e9e052a9388/Labs/Lab07-malloc/traces/binary-bal.rep
+https://raw.githubusercontent.com/fjc-hub/CS-APP/5c6ceeda5fdf394fcf6593e2daaa4e9e052a9388/Labs/Lab07-malloc/traces/binary2-bal.rep
+https://raw.githubusercontent.com/fjc-hub/CS-APP/5c6ceeda5fdf394fcf6593e2daaa4e9e052a9388/Labs/Lab07-malloc/traces/cccp-bal.rep
+https://raw.githubusercontent.com/fjc-hub/CS-APP/5c6ceeda5fdf394fcf6593e2daaa4e9e052a9388/Labs/Lab07-malloc/traces/coalescing-bal.rep
+https://raw.githubusercontent.com/fjc-hub/CS-APP/5c6ceeda5fdf394fcf6593e2daaa4e9e052a9388/Labs/Lab07-malloc/traces/cp-decl-bal.rep
+https://raw.githubusercontent.com/fjc-hub/CS-APP/5c6ceeda5fdf394fcf6593e2daaa4e9e052a9388/Labs/Lab07-malloc/traces/expr-bal.rep
+https://raw.githubusercontent.com/fjc-hub/CS-APP/5c6ceeda5fdf394fcf6593e2daaa4e9e052a9388/Labs/Lab07-malloc/traces/random-bal.rep
+https://raw.githubusercontent.com/fjc-hub/CS-APP/5c6ceeda5fdf394fcf6593e2daaa4e9e052a9388/Labs/Lab07-malloc/traces/random2-bal.rep
+https://raw.githubusercontent.com/fjc-hub/CS-APP/5c6ceeda5fdf394fcf6593e2daaa4e9e052a9388/Labs/Lab07-malloc/traces/realloc-bal.rep
+https://raw.githubusercontent.com/fjc-hub/CS-APP/5c6ceeda5fdf394fcf6593e2daaa4e9e052a9388/Labs/Lab07-malloc/traces/realloc2-bal.rep

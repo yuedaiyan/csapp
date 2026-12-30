@@ -1,0 +1,2 @@
+https://www.cs.cmu.edu/~213/labs/cprogramminglab.pdf
+https://www.cs.cmu.edu/~213/labs/cprogramminglab-handout.tar

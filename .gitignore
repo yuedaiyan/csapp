@@ -23,7 +23,7 @@
 # ========================================
 # macOS
 # ========================================
-
+*.dSYM/
 .DS_Store
 
 
@@ -42,3 +42,49 @@
 
 __pycache__/
 *.pyc
+
+# CSAPP local build outputs (start)
+/labs/**/*.o
+/labs/**/src/core
+/labs/**/src/core.[0-9]*
+/labs/lab0-cmu-f26/src/qtest
+/labs/datalab-csapp3e/src/btest
+/labs/datalab-csapp3e/src/fshow
+/labs/datalab-csapp3e/src/ishow
+/labs/**/src/csim
+/labs/**/src/test-trans
+/labs/**/src/tracegen
+/labs/**/src/trace.f[0-9]*
+/labs/**/src/trace.tmp
+/labs/**/src/trace.all
+/labs/**/src/.marker
+/labs/**/src/.csim_results
+/labs/malloclab-csapp3e/src/mdriver
+/labs/shlab-csapp3e/src/tsh
+/labs/shlab-csapp3e/src/myspin
+/labs/shlab-csapp3e/src/myint
+/labs/shlab-csapp3e/src/mysplit
+/labs/shlab-csapp3e/src/mystop
+/labs/proxylab-csapp3e/src/proxy
+/labs/proxylab-csapp3e/src/tiny/tiny
+/labs/proxylab-csapp3e/src/tiny/cgi-bin/adder
+/labs/sfslab-community/src/sfs-fsck
+/labs/sfslab-community/src/test-sfs
+/labs/sfslab-community/src/test-sfs-baseline
+/labs/sfslab-community/src/test-sfs-tsan
+/labs/sfslab-community/src/.perf_baseline*
+/labs/sfslab-community/src/tsan_output.log
+/labs/perflab-csapp3e/src/driver
+/labs/archlab-csapp3e/src/sim/**/*.yo
+/labs/archlab-csapp3e/src/sim/misc/yas
+/labs/archlab-csapp3e/src/sim/misc/yis
+/labs/archlab-csapp3e/src/sim/misc/hcl2c
+/labs/archlab-csapp3e/src/sim/seq/ssim
+/labs/archlab-csapp3e/src/sim/seq/ssim+
+/labs/archlab-csapp3e/src/sim/seq/seq-std.c
+/labs/archlab-csapp3e/src/sim/pipe/psim
+/labs/archlab-csapp3e/src/sim/pipe/pipe-std.c
+/labs/archlab-csapp3e/src/sim/pipe/[sl]driver.ys
+/labs/extras/linkerlab-xjtu/src/build/
+/labs/extras/linkerlab-xjtu/src/testcases/test[0-5]/test[0-5]
+# CSAPP local build outputs (end)

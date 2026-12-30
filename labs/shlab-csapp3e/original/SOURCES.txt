@@ -1,0 +1,2 @@
+https://csapp.cs.cmu.edu/3e/shlab.pdf
+https://csapp.cs.cmu.edu/3e/shlab-handout.tar

@@ -1,0 +1,4 @@
+https://csapp.cs.cmu.edu/3e/code.html
+https://csapp.cs.cmu.edu/3e/code.tar
+https://csapp.cs.cmu.edu/3e/code-all.tar
+SHA-256 values were computed locally from the downloaded archives.
