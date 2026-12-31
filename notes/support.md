@@ -1,6 +1,6 @@
 # 助教课、工具训练与阶段复习
 
-[返回课程表](README.md) · [练习路线](../../exercises/course/README.md) · [全部来源](sources.md)
+[返回课程表](README.md) · [练习路线](../exercises/course/README.md) · [全部来源](sources.md)
 
 ## Recitation · 按需要打开
 
@@ -35,5 +35,5 @@
 ## 阶段复习
 
 - 14 后做[期中复习](materials/recitations/Midterm_Review_Slides.pptx)，回头重做 W01–W06 中没把握的部分。W07 等 15 后再完成。
-- 24 后先看[期末串讲](materials/bootcamps/final_review.pdf)与 [R13](materials/recitations/rec13_slides.pdf)，再做[样卷](../../exercises/course/exams.md)。
+- 24 后先看[期末串讲](materials/bootcamps/final_review.pdf)与 [R13](materials/recitations/rec13_slides.pdf)，再做[样卷](../exercises/course/exams.md)。
 - [计算前沿专题](materials/lectures/27-future.pptx)选读，保留官网文件名。两份 PPTX 建议在 Mac 上打开。

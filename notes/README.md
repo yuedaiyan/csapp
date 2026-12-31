@@ -1,6 +1,6 @@
 # CSAPP · 学习路线
 
-[26 集录像与原版幻灯片](videos.md) · [课堂练习与样卷](../../exercises/course/README.md) · [助教课与工具训练](support.md) · [全部文件与来源](sources.md)
+[26 集录像与原版幻灯片](videos.md) · [课堂练习与样卷](../exercises/course/README.md) · [助教课与工具训练](support.md) · [全部文件与来源](sources.md)
 
 **第一次学习**　打开第 01 讲和 P1，读教材第 1 章。用已有的 hello.c 复述编译过程，再开始 Lab 0。学完第 02 讲补 P4、教材 2.4 和 R01 练习，再写 W01。每个单元可以拆成几次学习。
 
@@ -16,29 +16,29 @@
 | 讲次与 PDF | 教材第三版 | 视频 | 建议开始 / 自测 |
 |---|---|---|---|
 | [01 系统漫游](materials/lectures/01-overview.pdf) | 1 | [P1](https://www.bilibili.com/video/BV1iW411d7hd/?p=1) | L0 |
-| [02 位、字节和整数](materials/lectures/02-bits-bytes-ints.pdf) | 2.1–2.3，再补 2.4 | [P2](https://www.bilibili.com/video/BV1iW411d7hd/?p=2) [P3](https://www.bilibili.com/video/BV1iW411d7hd/?p=3) [P4](https://www.bilibili.com/video/BV1iW411d7hd/?p=4) | L1 · [W01](../../exercises/course/W01.md) |
+| [02 位、字节和整数](materials/lectures/02-bits-bytes-ints.pdf) | 2.1–2.3，再补 2.4 | [P2](https://www.bilibili.com/video/BV1iW411d7hd/?p=2) [P3](https://www.bilibili.com/video/BV1iW411d7hd/?p=3) [P4](https://www.bilibili.com/video/BV1iW411d7hd/?p=4) | L1 · [W01](../exercises/course/W01.md) |
 | [03 机器级程序 Ⅰ · 基础](materials/lectures/03-machine.pdf) | 3.1–3.6 | [P5](https://www.bilibili.com/video/BV1iW411d7hd/?p=5) [P6](https://www.bilibili.com/video/BV1iW411d7hd/?p=6) | — |
-| [04 机器级程序 Ⅱ · 控制与调用](materials/lectures/04-machine-beta.pdf) | 3.6–3.7 | [P6](https://www.bilibili.com/video/BV1iW411d7hd/?p=6) [P7](https://www.bilibili.com/video/BV1iW411d7hd/?p=7) | L2 · [W02](../../exercises/course/W02.md) |
+| [04 机器级程序 Ⅱ · 控制与调用](materials/lectures/04-machine-beta.pdf) | 3.6–3.7 | [P6](https://www.bilibili.com/video/BV1iW411d7hd/?p=6) [P7](https://www.bilibili.com/video/BV1iW411d7hd/?p=7) | L2 · [W02](../exercises/course/W02.md) |
 | [05 机器级程序 Ⅲ · 数据布局](materials/lectures/05-machine-gamma.pdf) | 3.7–3.9 | [P7](https://www.bilibili.com/video/BV1iW411d7hd/?p=7) [P8](https://www.bilibili.com/video/BV1iW411d7hd/?p=8) | — |
-| [06 机器级程序 Ⅳ · 综合](materials/lectures/06-machine-delta.pdf) | 3.10–3.11 | [P9](https://www.bilibili.com/video/BV1iW411d7hd/?p=9) | A · [W03](../../exercises/course/W03.md) |
+| [06 机器级程序 Ⅳ · 综合](materials/lectures/06-machine-delta.pdf) | 3.10–3.11 | [P9](https://www.bilibili.com/video/BV1iW411d7hd/?p=9) | A · [W03](../exercises/course/W03.md) |
 | [07 链接](materials/lectures/07-linking.pdf) | 7 | [P13](https://www.bilibili.com/video/BV1iW411d7hd/?p=13) | X7 |
-| [08 设计与调试](materials/lectures/08-design-debugging.pdf) | 9.10–9.12 预读 | 读本讲 PDF | [W04](../../exercises/course/W04.md) |
+| [08 设计与调试](materials/lectures/08-design-debugging.pdf) | 9.10–9.12 预读 | 读本讲 PDF | [W04](../exercises/course/W04.md) |
 | [09 存储器层次结构](materials/lectures/09-memory-hierarchy.pdf) | 6.1–6.3 | [P11](https://www.bilibili.com/video/BV1iW411d7hd/?p=11) | — |
-| [10 高速缓存](materials/lectures/10-cache-memories.pdf) | 6.4–6.7 | [P12](https://www.bilibili.com/video/BV1iW411d7hd/?p=12) | L4 · X4 · [W05](../../exercises/course/W05.md) |
+| [10 高速缓存](materials/lectures/10-cache-memories.pdf) | 6.4–6.7 | [P12](https://www.bilibili.com/video/BV1iW411d7hd/?p=12) | L4 · X4 · [W05](../exercises/course/W05.md) |
 | [11 虚拟内存概念](materials/lectures/11-vm-concepts.pdf) | 9.1–9.6 | [P17](https://www.bilibili.com/video/BV1iW411d7hd/?p=17) | — |
-| [12 虚拟内存系统](materials/lectures/12-vm-details.pdf) | 9.7–9.8 | [P18](https://www.bilibili.com/video/BV1iW411d7hd/?p=18) | [W06](../../exercises/course/W06.md) |
+| [12 虚拟内存系统](materials/lectures/12-vm-details.pdf) | 9.7–9.8 | [P18](https://www.bilibili.com/video/BV1iW411d7hd/?p=18) | [W06](../exercises/course/W06.md) |
 | [13 动态分配基础](materials/lectures/13-malloc-basic.pdf) | 9.9 | [P19](https://www.bilibili.com/video/BV1iW411d7hd/?p=19) | L5 |
 | [14 动态分配进阶](materials/lectures/14-malloc-advanced.pdf) | 9.9 复习，9.10–9.12 | [P20](https://www.bilibili.com/video/BV1iW411d7hd/?p=20) | 期中复习 |
-| [15 程序优化](materials/lectures/15-optimization.pdf) | 5 | [P10](https://www.bilibili.com/video/BV1iW411d7hd/?p=10) | P · [W07](../../exercises/course/W07.md) |
+| [15 程序优化](materials/lectures/15-optimization.pdf) | 5 | [P10](https://www.bilibili.com/video/BV1iW411d7hd/?p=10) | P · [W07](../exercises/course/W07.md) |
 | [16 进程与多任务](materials/lectures/16-processes.pdf) | 8.1–8.4 | [P14](https://www.bilibili.com/video/BV1iW411d7hd/?p=14) | — |
-| [17 异常控制流与信号](materials/lectures/17-ecf.pdf) | 8.5–8.8 | [P15](https://www.bilibili.com/video/BV1iW411d7hd/?p=15) | L6 · [W08](../../exercises/course/W08.md) |
+| [17 异常控制流与信号](materials/lectures/17-ecf.pdf) | 8.5–8.8 | [P15](https://www.bilibili.com/video/BV1iW411d7hd/?p=15) | L6 · [W08](../exercises/course/W08.md) |
 | [18 系统 I/O 与文件系统](materials/lectures/18-system-io.pdf) | 10 | [P16](https://www.bilibili.com/video/BV1iW411d7hd/?p=16) | — |
 | [19 文件系统与网络编程 Ⅰ](materials/lectures/19-netprog1.pdf) | 11.1–11.4 | [P21](https://www.bilibili.com/video/BV1iW411d7hd/?p=21) | — |
-| [20 网络编程 Ⅱ](materials/lectures/20-netprog2.pdf) | 11.4–11.6 | [P22](https://www.bilibili.com/video/BV1iW411d7hd/?p=22) | L7 · [W09](../../exercises/course/W09.md) |
+| [20 网络编程 Ⅱ](materials/lectures/20-netprog2.pdf) | 11.4–11.6 | [P22](https://www.bilibili.com/video/BV1iW411d7hd/?p=22) | L7 · [W09](../exercises/course/W09.md) |
 | [21 并发编程](materials/lectures/21-concprog.pdf) | 12.1–12.3 | [P23](https://www.bilibili.com/video/BV1iW411d7hd/?p=23) | — |
 | [22 同步基础](materials/lectures/22-sync-basic.pdf) | 12.4、12.5.1–3 | [P24](https://www.bilibili.com/video/BV1iW411d7hd/?p=24) | L8 |
 | [23 同步进阶](materials/lectures/23-sync-advanced.pdf) | 12.5.4–5、12.7–8 | [P25](https://www.bilibili.com/video/BV1iW411d7hd/?p=25) | — |
-| [24 线程级并行](materials/lectures/24-parallelism.pdf) | 12.6 | [P26](https://www.bilibili.com/video/BV1iW411d7hd/?p=26) | [W10](../../exercises/course/W10.md) |
+| [24 线程级并行](materials/lectures/24-parallelism.pdf) | 12.6 | [P26](https://www.bilibili.com/video/BV1iW411d7hd/?p=26) | [W10](../exercises/course/W10.md) |
 
 **录像顺序提醒**　P13 链接在此提前到第 07 讲。P10 优化放到第 15 讲。第 08 讲没有独立的同名录像，直接看新版课件。第 4 章在 06 以后选读。第 19 讲涉及文件系统的部分也以第 18、19 讲的新版 PDF 为准。
 

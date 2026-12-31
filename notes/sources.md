@@ -1,6 +1,6 @@
 # 原始资料目录
 
-[学习顺序](README.md) · [2015 秋原课表](https://www.cs.cmu.edu/afs/cs/academic/class/15213-f15/www/schedule.html) · [新版课表](https://www.cs.cmu.edu/~213/schedule.html) · [习题](../../exercises/course/README.md)
+[学习顺序](README.md) · [2015 秋原课表](https://www.cs.cmu.edu/afs/cs/academic/class/15213-f15/www/schedule.html) · [新版课表](https://www.cs.cmu.edu/~213/schedule.html) · [习题](../exercises/course/README.md)
 
 学校的 ~213 页面会换学期。这里保留本次下载的个人阅读副本，文件清单记录 SHA-256。PDF 页数按文件计。资料来自不同年份，以封面为准。课上所用的校内账号、Shark 和 AFS 路径在 AWS 上不可直接使用。
 

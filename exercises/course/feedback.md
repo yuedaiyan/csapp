@@ -4,7 +4,7 @@
 
 ## CMU 课堂活动参考解
 
-[控制流](../../notes/course/materials/activities/machine-control-soln.pdf) · [过程调用](../../notes/course/materials/activities/machine-procedures-soln.pdf)
+[控制流](../../notes/materials/activities/machine-control-soln.pdf) · [过程调用](../../notes/materials/activities/machine-procedures-soln.pdf)
 
 ## 自编练习核对要点
 
