@@ -2,7 +2,7 @@
     "files.exclude": {
         "**/SHA256SUMS": true,
         "**/*.sha256": true,
-        "**/*.tar": true
+        // "**/*tar": true
     },
     "workbench.colorCustomizations": {
         // "titleBar.activeBackground": "#523d11",

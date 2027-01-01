@@ -9,13 +9,13 @@
  * Developed for courses 15-213/18-213/15-513 by R. E. Bryant, 2017
  * Extended to store strings, 2018
  *
- * TODO: fill in your name and Andrew ID
- * @author XXX <XXX@andrew.cmu.edu>
+ * @author yuedaiyan <yuedaiyan2003@gmail.com>
  */
 
 #include "queue.h"
 #include "harness.h"
 
+#include <stdio.h>
 #include <stdlib.h>
 #include <string.h>
 
@@ -25,8 +25,13 @@
  */
 queue_t *queue_new(void) {
     queue_t *q = malloc(sizeof(queue_t));
-    /* What if malloc returned NULL? */
+
+    if (q == NULL)
+        return NULL;
+
     q->head = NULL;
+    q->tail = NULL;
+    q->size = 0;
     return q;
 }
 
@@ -35,8 +40,18 @@ queue_t *queue_new(void) {
  * @param[in] q The queue to free
  */
 void queue_free(queue_t *q) {
-    /* How about freeing the list elements and the strings? */
-    /* Free queue structure */
+    if (q == NULL)
+        return;
+
+    list_ele_t *head = q->head;
+
+    while (head != NULL) {
+        list_ele_t *next = head->next;
+        free(head->value);
+        free(head);
+        head = next;
+    }
+
     free(q);
 }
 
@@ -45,6 +60,7 @@ void queue_free(queue_t *q) {
  *
  * This function explicitly allocates space to create a copy of `s`.
  * The inserted element points to a copy of `s`, instead of `s` itself.
+ * ************************************************************************************************************************
  *
  * @param[in] q The queue to insert into
  * @param[in] s String to be copied and inserted into the queue
@@ -53,13 +69,31 @@ void queue_free(queue_t *q) {
  * @return false if q is NULL, or memory allocation failed
  */
 bool queue_insert_head(queue_t *q, const char *s) {
-    list_ele_t *newh;
-    /* What should you do if the q is NULL? */
-    newh = malloc(sizeof(list_ele_t));
-    /* Don't forget to allocate space for the string and copy it */
-    /* What if either call to malloc returns NULL? */
+    if (q == NULL || s == NULL)
+        return false;
+
+    list_ele_t *newh = malloc(sizeof(list_ele_t));
+    if (newh == NULL)
+        return false;
+
+    newh->value = malloc(strlen(s) + 1);
+    if (newh->value == NULL) {
+        // release the newly requested newh*
+        free(newh);
+        return false;
+    }
+
+    strcpy(newh->value, s);
     newh->next = q->head;
+
     q->head = newh;
+    q->size++;
+
+    // if tail* is NUll, it means this node is the first node, so let the tail*
+    // point to this node
+    if (q->tail == NULL)
+        q->tail = q->head;
+
     return true;
 }
 
@@ -76,9 +110,29 @@ bool queue_insert_head(queue_t *q, const char *s) {
  * @return false if q is NULL, or memory allocation failed
  */
 bool queue_insert_tail(queue_t *q, const char *s) {
-    /* You need to write the complete code for this function */
-    /* Remember: It should operate in O(1) time */
-    return false;
+    if (q == NULL || s == NULL)
+        return false;
+
+    list_ele_t *newh = malloc(sizeof(list_ele_t));
+    if (newh == NULL)
+        return false;
+
+    newh->value = malloc(strlen(s) + 1);
+    if (newh->value == NULL) {
+        // release the newly requested newh*
+        free(newh);
+        return false;
+    }
+
+    strcpy(newh->value, s);
+    newh->next = NULL;
+
+    q->tail->next = newh;
+    q->tail = newh;
+
+    q->size++;
+
+    return true;
 }
 
 /**
@@ -99,8 +153,23 @@ bool queue_insert_tail(queue_t *q, const char *s) {
  * @return false if q is NULL or empty
  */
 bool queue_remove_head(queue_t *q, char *buf, size_t bufsize) {
-    /* You need to fix up this code. */
+    if (q == NULL || q->size == 0)
+        return false;
+
+    list_ele_t *curr_node = q->head;
     q->head = q->head->next;
+    q->size--;
+    if (q->tail == q->head)
+        q->tail = NULL;
+
+    if (buf != NULL) {
+        strncpy(buf, curr_node->value, bufsize - 1);
+        buf[bufsize - 1] = '\0';
+    }
+
+    free(curr_node->value);
+    free(curr_node);
+
     return true;
 }
 
@@ -115,12 +184,14 @@ bool queue_remove_head(queue_t *q, char *buf, size_t bufsize) {
  *         0 if q is NULL or empty
  */
 size_t queue_size(queue_t *q) {
-    /* You need to write the code for this function */
-    /* Remember: It should operate in O(1) time */
-    return 0;
+    if (q == NULL)
+        return 0;
+
+    return q->size;
 }
 
 /**
+ *
  * @brief Reverse the elements in a queue
  *
  * This function does not allocate or free any list elements, i.e. it does
@@ -129,6 +200,22 @@ size_t queue_size(queue_t *q) {
  *
  * @param[in] q The queue to reverse
  */
-void queue_reverse(queue_t *q) {
-    /* You need to write the code for this function */
+void queue_reverse(queue_t *q) { // new version
+    if (q == NULL || q->size <= 1)
+        return;
+
+    list_ele_t *one = NULL;
+    list_ele_t *two = q->head;
+    list_ele_t *three = q->head->next;
+
+    while (three != NULL) {
+        two->next = one;
+        one = two;
+        two = three;
+        three = three->next;
+    }
+
+    two->next = one;
+    q->tail = q->head;
+    q->head = two;
 }

@@ -44,10 +44,18 @@ typedef struct {
      *        queue is empty.
      */
     list_ele_t *head;
-    /*
-     * TODO: You will need to add more fields to this structure
-     *       to efficiently implement q_size and q_insert_tail
+
+    /**
+     * @brief Pointer to the last element in the queue, or NULL if the
+     *        queue is empty.
      */
+    list_ele_t *tail;
+
+    /**
+     * @brief Size of the elements.
+     */
+    size_t size;
+
 } queue_t;
 
 /************** Operations on queue ************************/
