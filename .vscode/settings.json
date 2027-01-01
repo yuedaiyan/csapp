@@ -4,26 +4,30 @@
         "**/*.sha256": true,
         "**/*.tar": true
     },
-
+    "workbench.colorCustomizations": {
+        // "titleBar.activeBackground": "#523d11",
+        // "titleBar.activeForeground": "#ffffff",
+        // "titleBar.inactiveBackground": "#3b0764",
+        "statusBarItem.remoteBackground": "#ebaf5a",
+        "statusBarItem.remoteForeground": "#000000",
+        // "activityBar.border": "#ebaf5a"
+    },
     "[c]": {
-        "editor.defaultFormatter": "llvm-vs-code-extensions.vscode-clangd",
+        // "editor.defaultFormatter": "ms-vscode.cpptools",
         "editor.formatOnSave": false,
         "editor.tabSize": 4,
         "editor.insertSpaces": true
     },
-
     "[cpp]": {
         "editor.defaultFormatter": "ms-vscode.cpptools",
         "editor.formatOnSave": false,
         "editor.tabSize": 4,
         "editor.insertSpaces": true
     },
-
     "[makefile]": {
         "editor.insertSpaces": false,
         "editor.tabSize": 4
     },
-
     "C_Cpp.formatting": "clangFormat",
     "C_Cpp.clang_format_path": "/usr/bin/clang-format",
     "C_Cpp.clang_format_style": "file",
