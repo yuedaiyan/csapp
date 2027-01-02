@@ -1,7 +1,7 @@
 {
     "files.exclude": {
-        "**/SHA256SUMS": true,
-        "**/*.sha256": true,
+        // "**/SHA256SUMS": true,
+        // "**/*.sha256": true,
         // "**/*tar": true
     },
     "workbench.colorCustomizations": {
@@ -9,7 +9,7 @@
         // "titleBar.activeForeground": "#ffffff",
         // "titleBar.inactiveBackground": "#3b0764",
         "statusBarItem.remoteBackground": "#ebaf5a",
-        "statusBarItem.remoteForeground": "#000000",
+        "statusBarItem.remoteForeground": "#000000"
         // "activityBar.border": "#ebaf5a"
     },
     "[c]": {
